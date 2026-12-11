@@ -9,7 +9,7 @@ const UNIT_DATA = {
   "95": [
     {
       type: "84㎡C",
-      image: "images/95) 84 C.jpg",
+      image: "images/95) 84 C.png",
       households: "총 180세대",
       exclusive: "84.9970㎡ (25.71평)",
       actualUse: "127.0767㎡ (38.44평)",
@@ -17,7 +17,7 @@ const UNIT_DATA = {
     },
     {
       type: "84㎡F",
-      image: "images/95) 84 F.jpg",
+      image: "images/95) 84 F.png",
       households: "총 90세대",
       exclusive: "84.9998㎡ (25.71평)",
       actualUse: "120.6540㎡ (36.50평)",
@@ -25,7 +25,7 @@ const UNIT_DATA = {
     },
     {
       type: "116㎡A",
-      image: "images/95) 116 A.jpg",
+      image: "images/95) 116 A.png",
       households: "총 92세대",
       exclusive: "116.9981㎡ (35.39평)",
       actualUse: "186.1362㎡ (56.31평)",
@@ -33,7 +33,7 @@ const UNIT_DATA = {
     },
     {
       type: "116㎡B",
-      image: "images/95) 116 B.jpg",
+      image: "images/95) 116 B.png",
       households: "총 180세대",
       exclusive: "116.9987㎡ (35.39평)",
       actualUse: "178.4450㎡ (53.98평)",
@@ -41,7 +41,7 @@ const UNIT_DATA = {
     },
     {
       type: "128㎡A",
-      image: "images/95) 128 A.jpg",
+      image: "images/95) 128 A.png",
       households: "총 90세대",
       exclusive: "128.9983㎡ (39.02평)",
       actualUse: "182.2868㎡ (55.14평)",
@@ -49,7 +49,7 @@ const UNIT_DATA = {
     },
     {
       type: "129㎡B",
-      image: "images/95) 129B.jpg",
+      image: "images/95) 129B.png",
       households: "총 176세대",
       exclusive: "129.9995㎡ (39.32평)",
       actualUse: "190.1615㎡ (57.52평)",
@@ -57,7 +57,7 @@ const UNIT_DATA = {
     },
     {
       type: "PH184㎡B",
-      image: "images/95) 184 B.jpg",
+      image: "images/95) 184 B.png",
       households: "총 2세대 (49F 펜트하우스)",
       exclusive: "184.9968㎡ (55.96평)",
       actualUse: "388.4932㎡ (117.52평 · 테라스 33.31평 포함)",
@@ -65,7 +65,7 @@ const UNIT_DATA = {
     },
     {
       type: "PH188㎡A",
-      image: "images/95) 188A.jpg",
+      image: "images/95) 188A.png",
       households: "총 2세대 (49F 펜트하우스)",
       exclusive: "188.9949㎡ (57.17평)",
       actualUse: "311.3798㎡ (94.19평 · 테라스 11.56평 포함)",
@@ -75,7 +75,7 @@ const UNIT_DATA = {
   "99": [
     {
       type: "84㎡A",
-      image: "images/99) 84 A.jpg",
+      image: "images/99) 84 A.png",
       households: "총 334세대",
       exclusive: "84.9916㎡ (25.71평)",
       actualUse: "138.4800㎡ (41.89평)",
@@ -83,7 +83,7 @@ const UNIT_DATA = {
     },
     {
       type: "84㎡B",
-      image: "images/99) 84 B.jpg",
+      image: "images/99) 84 B.png",
       households: "총 84세대",
       exclusive: "84.9979㎡ (25.71평)",
       actualUse: "140.2087㎡ (42.41평)",
@@ -91,7 +91,7 @@ const UNIT_DATA = {
     },
     {
       type: "84㎡C",
-      image: "images/99) 84 C.jpg",
+      image: "images/99) 84 C.png",
       households: "총 166세대",
       exclusive: "84.9970㎡ (25.71평)",
       actualUse: "127.0767㎡ (38.44평)",
@@ -99,7 +99,7 @@ const UNIT_DATA = {
     },
     {
       type: "84㎡D",
-      image: "images/99) 84 D.jpg",
+      image: "images/99) 84 D.png",
       households: "총 164세대",
       exclusive: "84.9948㎡ (25.71평)",
       actualUse: "123.2482㎡ (37.28평)",
@@ -107,7 +107,7 @@ const UNIT_DATA = {
     },
     {
       type: "84㎡E",
-      image: "images/99) 84 E.jpg",
+      image: "images/99) 84 E.png",
       households: "총 164세대",
       exclusive: "84.9975㎡ (25.71평)",
       actualUse: "120.6517㎡ (36.50평)",
@@ -115,7 +115,7 @@ const UNIT_DATA = {
     },
     {
       type: "99㎡A",
-      image: "images/99) 99 A.jpg",
+      image: "images/99) 99 A.png",
       households: "총 78세대",
       exclusive: "99.9965㎡ (30.25평)",
       actualUse: "156.1069㎡ (47.22평)",
@@ -123,7 +123,7 @@ const UNIT_DATA = {
     },
     {
       type: "PH148㎡E",
-      image: "images/99) 148 E.jpg",
+      image: "images/99) 148 E.png",
       households: "총 1세대 (46F 펜트하우스)",
       exclusive: "148.9945㎡ (45.07평)",
       actualUse: "286.2782㎡ (86.60평 · 테라스 17.53평 포함)",
@@ -131,7 +131,7 @@ const UNIT_DATA = {
     },
     {
       type: "PH158㎡D",
-      image: "images/99) 158 D.jpg",
+      image: "images/99) 158 D.png",
       households: "총 1세대 (44F 펜트하우스)",
       exclusive: "158.9937㎡ (48.10평)",
       actualUse: "297.9936㎡ (90.14평 · 테라스 18.12평 포함)",
@@ -139,7 +139,7 @@ const UNIT_DATA = {
     },
     {
       type: "PH162㎡C",
-      image: "images/99) 162 C.jpg",
+      image: "images/99) 162 C.png",
       households: "총 4세대 (44·48F 펜트하우스)",
       exclusive: "162.9999㎡ (49.31평)",
       actualUse: "250.4194㎡ (75.75평 · 테라스 8.65평 포함)",
